@@ -1,0 +1,6 @@
+run,pwfs_accept,mean_accept,mean_flips_vs_pwfs,mean_accept_pwfs_reject,q10_linear_accept,q10_linear_flips_vs_pwfs,q10_linear_accept_pwfs_reject
+Adult MIxSeed,486,515,29,29,490,4,4
+Adult imputation-only,518,528,10,10,523,5,5
+Adult m=5xseed,478,517,39,39,488,10,10
+Diabetes MLP,45,57,12,12,47,2,2
+Diabetes logistic,51,61,10,10,51,0,0

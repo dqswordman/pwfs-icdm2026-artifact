@@ -1,0 +1,6 @@
+run,run_dir,n_worlds,quota,quota_label,n_accept,flip_vs_pwfs,rank_top5_overlap_pwfs_score_vs_quota_score_candidate_id_tiebreak,rank_top10_overlap_pwfs_score_vs_quota_score_candidate_id_tiebreak,quota_score_top5_tie_band_size,spearman,kendall_tau,neighbor_accept_pwfs_reject,pwfs_accept_neighbor_reject,accept_set_equals_pwfs
+adult_mi_x_seed,artifacts/runs/adult_mi_x_seed,9,5,5of9,523,37,0.0,0.0,486,0.8412488915693123,0.6972595329701838,37,0,False
+adult_mi_x_seed,artifacts/runs/adult_mi_x_seed,9,6,6of9,508,22,0.0,0.0,486,0.8412488915693123,0.6972595329701838,22,0,False
+adult_mi_x_seed,artifacts/runs/adult_mi_x_seed,9,7,7of9,500,14,0.0,0.0,486,0.8412488915693123,0.6972595329701838,14,0,False
+adult_mi_x_seed,artifacts/runs/adult_mi_x_seed,9,8,8of9,491,5,0.0,0.0,486,0.8412488915693123,0.6972595329701838,5,0,False
+adult_mi_x_seed,artifacts/runs/adult_mi_x_seed,9,9,9of9,486,0,0.0,0.0,486,0.8412488915693123,0.6972595329701838,0,0,True

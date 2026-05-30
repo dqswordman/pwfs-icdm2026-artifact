@@ -1,0 +1,7 @@
+{
+  "model_seeds": [
+    101
+  ],
+  "n_imputations": 3,
+  "run_name": "adult_imputation_only"
+}

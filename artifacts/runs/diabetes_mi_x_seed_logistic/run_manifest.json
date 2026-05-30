@@ -1,0 +1,14 @@
+{
+  "dataset": "diabetes",
+  "delta": 0.03,
+  "eta": 0.004,
+  "flip_vs_single_world": 9,
+  "flip_vs_world_frequency": 9,
+  "model_type": "logistic_regression",
+  "n_candidates": 2727,
+  "n_pwfs_accept": 51,
+  "n_worlds": 9,
+  "neighbor_accepts_pwfs_rejects_count": 13,
+  "run_name": "diabetes_mi_x_seed_logistic",
+  "world_family": "mi_x_seed"
+}

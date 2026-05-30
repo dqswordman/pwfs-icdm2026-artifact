@@ -1,0 +1,6 @@
+run,run_dir,n_worlds,quota,quota_label,n_accept,flip_vs_pwfs,rank_top5_overlap_pwfs_score_vs_quota_score_candidate_id_tiebreak,rank_top10_overlap_pwfs_score_vs_quota_score_candidate_id_tiebreak,quota_score_top5_tie_band_size,spearman,kendall_tau,neighbor_accept_pwfs_reject,pwfs_accept_neighbor_reject,accept_set_equals_pwfs
+diabetes_mi_x_seed_mlp,artifacts/runs/diabetes_mi_x_seed_mlp,9,5,5of9,56,11,0.0,0.1,45,0.2641739233494999,0.2161785716479805,11,0,False
+diabetes_mi_x_seed_mlp,artifacts/runs/diabetes_mi_x_seed_mlp,9,6,6of9,53,8,0.0,0.1,45,0.2641739233494999,0.2161785716479805,8,0,False
+diabetes_mi_x_seed_mlp,artifacts/runs/diabetes_mi_x_seed_mlp,9,7,7of9,47,2,0.0,0.1,45,0.2641739233494999,0.2161785716479805,2,0,False
+diabetes_mi_x_seed_mlp,artifacts/runs/diabetes_mi_x_seed_mlp,9,8,8of9,47,2,0.0,0.1,45,0.2641739233494999,0.2161785716479805,2,0,False
+diabetes_mi_x_seed_mlp,artifacts/runs/diabetes_mi_x_seed_mlp,9,9,9of9,45,0,0.0,0.1,45,0.2641739233494999,0.2161785716479805,0,0,True

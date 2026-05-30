@@ -1,0 +1,7 @@
+{
+  "contains_encounter_identifier": false,
+  "contains_patient_identifier": false,
+  "row_id": "anonymous integer index",
+  "row_traces_file": "row_traces.parquet",
+  "usage": "recompute support, lift, failure indicators, and row bootstrap summaries"
+}

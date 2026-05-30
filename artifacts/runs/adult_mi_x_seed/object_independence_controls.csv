@@ -1,0 +1,7 @@
+control,accept_flip_count,top5_overlap,spearman
+single_world,40,0.2,0.893865822633303
+world_frequency,37,0.0,0.8412488915693123
+mean_fusion,29,0.2,0.892968318897195
+q10_fusion,4,0.2,0.8900286420544914
+min_lift_only,7,0.4,0.9956791732591866
+min_support_only,630,0.0,0.5745693290367144

@@ -1,0 +1,17 @@
+run,metric,point,mean,ci_low,ci_high
+adult_mi_x_seed,n_pwfs_accept,486.0,467.018,434.475,496.525
+adult_mi_x_seed,flip_vs_single_world,40.0,41.708,24.0,62.52499999999998
+adult_mi_x_seed,flip_vs_world_frequency,37.0,38.796,22.0,60.0
+adult_mi_x_seed,neighbor_union_accept_pwfs_reject,45.0,50.764,32.0,75.0
+adult_mi_x_seed,rank_top5_overlap_pwfs_vs_wf_frequency_candidate_id_tiebreak,0.0,0.0,0.0,0.0
+adult_mi_x_seed,rank_top10_overlap_pwfs_vs_wf_frequency_candidate_id_tiebreak,0.0,0.0,0.0,0.0
+adult_mi_x_seed,spearman_pwfs_world_frequency,0.8412488915693123,0.8421966767609811,0.8305768653590866,0.8524219075363505
+adult_mi_x_seed,kendall_tau_pwfs_world_frequency,0.6972595329701838,0.7009673319732599,0.6888227232169395,0.7121382811842619
+diabetes_mi_x_seed,n_pwfs_accept,45.0,76.44,49.0,108.0
+diabetes_mi_x_seed,flip_vs_single_world,12.0,17.462,9.0,27.0
+diabetes_mi_x_seed,flip_vs_world_frequency,11.0,15.17,6.475000000000001,25.0
+diabetes_mi_x_seed,neighbor_union_accept_pwfs_reject,17.0,21.726,12.0,33.52499999999998
+diabetes_mi_x_seed,rank_top5_overlap_pwfs_vs_wf_frequency_candidate_id_tiebreak,0.0,0.0208,0.0,0.2
+diabetes_mi_x_seed,rank_top10_overlap_pwfs_vs_wf_frequency_candidate_id_tiebreak,0.1,0.09800000000000002,0.0,0.3
+diabetes_mi_x_seed,spearman_pwfs_world_frequency,0.26417392334949996,0.3200279924319863,0.26052186796526394,0.3756358892008854
+diabetes_mi_x_seed,kendall_tau_pwfs_world_frequency,0.21617857164798057,0.26196624126027557,0.21296224821192614,0.3076634519164006

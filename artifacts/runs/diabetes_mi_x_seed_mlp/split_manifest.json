@@ -1,0 +1,5 @@
+{
+  "raw_identifiers_released": false,
+  "run_name": "diabetes_mi_x_seed_mlp",
+  "split": "patient-grouped 60/20/20 train/validation/test split"
+}

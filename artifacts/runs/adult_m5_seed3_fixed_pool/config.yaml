@@ -1,0 +1,12 @@
+run_name: adult_m5_seed3_fixed_pool
+dataset: adult
+model_type: compact_mlp
+world_family: mi_x_seed_m5_fixed_pool
+n_imputations: 5
+model_seeds: [101, 202, 303]
+eta: 0.004
+delta: 0.03
+candidate_depth: 2
+candidate_eligibility: "exact same 1466-candidate Adult MIxSeed fixed pool"
+split: "official raw train/test split"
+nominal_world: "0:101"

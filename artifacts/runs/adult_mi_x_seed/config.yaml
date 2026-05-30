@@ -1,0 +1,12 @@
+run_name: adult_mi_x_seed
+dataset: adult
+model_type: compact_mlp
+world_family: mi_x_seed
+n_imputations: 3
+model_seeds: [101, 202, 303]
+eta: 0.004
+delta: 0.03
+candidate_depth: 2
+candidate_eligibility: "official training split only; coverage >= 0.02; count >= 200"
+split: "official raw train/test split"
+nominal_world: "0:101"

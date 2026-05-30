@@ -1,0 +1,16 @@
+name: pwfs-artifact
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pandas
+  - numpy
+  - pyarrow
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - pytorch
+  - pip
+  - pip:
+      - lightgbm
+      - miceforest

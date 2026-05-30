@@ -1,0 +1,14 @@
+{
+  "dataset": "adult",
+  "delta": 0.03,
+  "eta": 0.004,
+  "flip_vs_single_world": 8,
+  "flip_vs_world_frequency": 11,
+  "model_type": "compact_mlp",
+  "n_candidates": 1466,
+  "n_pwfs_accept": 518,
+  "n_worlds": 3,
+  "neighbor_accepts_pwfs_rejects_count": 13,
+  "run_name": "adult_imputation_only",
+  "world_family": "imputation_only"
+}

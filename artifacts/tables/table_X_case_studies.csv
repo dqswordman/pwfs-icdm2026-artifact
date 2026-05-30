@@ -1,0 +1,5 @@
+dataset,case_type,subgroup,neighbor,min_support,min_lift,rejection_reason
+Adult,support_collapse,education=Assoc-voc AND fnlwgt<=1.78e+05,"SW, WF",0.00399,0.03097,support below eta
+Adult,lift_collapse,sex=Male AND fnlwgt>=1.78e+05,"SW, WF",0.05817,0.02949,lift below delta
+Diabetes,support_collapse,insulin=Down AND A1Cresult=>7,SW,0.0038,0.03828,support below eta
+Diabetes,lift_collapse,payer_code_grouped=MC AND diag_2_group=genitourinary,"SW, WF",0.00495,0.02973,lift below delta

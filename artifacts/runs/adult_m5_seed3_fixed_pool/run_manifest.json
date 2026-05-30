@@ -1,0 +1,14 @@
+{
+  "dataset": "adult",
+  "delta": 0.03,
+  "eta": 0.004,
+  "flip_vs_single_world": 45,
+  "flip_vs_world_frequency": 40,
+  "model_type": "compact_mlp",
+  "n_candidates": 1466,
+  "n_pwfs_accept": 478,
+  "n_worlds": 15,
+  "neighbor_accepts_pwfs_rejects_count": 55,
+  "run_name": "adult_m5_seed3_fixed_pool",
+  "world_family": "mi_x_seed_m5_fixed_pool"
+}

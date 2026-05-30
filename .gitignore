@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs/temp
+*.log
+*.tmp
+*.bak
+
+# LaTeX build byproducts
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
+
+# Raw data: do not redistribute
+data/raw/
+data/downloads/
+*.zip
+*.tar
+*.tar.gz
+
+# Local/private
+.env
+*.pem
+*.key
+secrets.*
+credentials.*
+token.*

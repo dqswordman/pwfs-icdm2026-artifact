@@ -1,0 +1,57 @@
+{
+  "b": 500,
+  "delta": 0.03,
+  "eta": 0.004,
+  "metrics": {
+    "flip_vs_single_world": {
+      "ci_high": 27.0,
+      "ci_low": 9.0,
+      "mean": 17.462,
+      "point": 12
+    },
+    "flip_vs_world_frequency": {
+      "ci_high": 25.0,
+      "ci_low": 6.475000000000001,
+      "mean": 15.17,
+      "point": 11
+    },
+    "kendall_tau_pwfs_world_frequency": {
+      "ci_high": 0.3076634519164006,
+      "ci_low": 0.21296224821192614,
+      "mean": 0.26196624126027557,
+      "point": 0.21617857164798057
+    },
+    "n_pwfs_accept": {
+      "ci_high": 108.0,
+      "ci_low": 49.0,
+      "mean": 76.44,
+      "point": 45
+    },
+    "neighbor_union_accept_pwfs_reject": {
+      "ci_high": 33.52499999999998,
+      "ci_low": 12.0,
+      "mean": 21.726,
+      "point": 17
+    },
+    "rank_top10_overlap_pwfs_vs_wf_frequency_candidate_id_tiebreak": {
+      "ci_high": 0.3,
+      "ci_low": 0.0,
+      "mean": 0.09800000000000002,
+      "point": 0.1
+    },
+    "rank_top5_overlap_pwfs_vs_wf_frequency_candidate_id_tiebreak": {
+      "ci_high": 0.2,
+      "ci_low": 0.0,
+      "mean": 0.0208,
+      "point": 0.0
+    },
+    "spearman_pwfs_world_frequency": {
+      "ci_high": 0.3756358892008854,
+      "ci_low": 0.26052186796526394,
+      "mean": 0.3200279924319863,
+      "point": 0.26417392334949996
+    }
+  },
+  "nominal_world": "0:101",
+  "run": "diabetes_mi_x_seed"
+}

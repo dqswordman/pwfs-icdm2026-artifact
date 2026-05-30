@@ -1,0 +1,6 @@
+run,worlds,candidates,pwfs_accept,flips_vs_single_world,flips_vs_world_frequency
+Adult MIxSeed,9,1466,486,40,37
+Adult imputation-only,3,1466,518,8,11
+Adult m=5xseed,15,1466,478,45,40
+Diabetes MLP,9,2727,45,12,11
+Diabetes logistic,9,2727,51,9,9

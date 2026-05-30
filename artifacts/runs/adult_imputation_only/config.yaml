@@ -1,0 +1,12 @@
+run_name: adult_imputation_only
+dataset: adult
+model_type: compact_mlp
+world_family: imputation_only
+n_imputations: 3
+model_seeds: [101]
+eta: 0.004
+delta: 0.03
+candidate_depth: 2
+candidate_eligibility: "official training split only; coverage >= 0.02; count >= 200"
+split: "official raw train/test split"
+nominal_world: "0:101"

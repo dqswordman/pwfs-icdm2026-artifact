@@ -1,0 +1,12 @@
+run_name: diabetes_mi_x_seed_mlp
+dataset: diabetes
+model_type: compact_mlp
+world_family: mi_x_seed
+n_imputations: 3
+model_seeds: [101, 202, 303]
+eta: 0.004
+delta: 0.03
+candidate_depth: 2
+candidate_eligibility: "completed train/validation features only; coverage >= 0.01; count >= 200"
+split: "patient-grouped 60/20/20 train/validation/test split"
+nominal_world: "0:101"

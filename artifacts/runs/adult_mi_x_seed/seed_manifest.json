@@ -1,0 +1,9 @@
+{
+  "model_seeds": [
+    101,
+    202,
+    303
+  ],
+  "n_imputations": 3,
+  "run_name": "adult_mi_x_seed"
+}

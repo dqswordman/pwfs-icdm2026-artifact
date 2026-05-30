@@ -1,0 +1,14 @@
+{
+  "dataset": "diabetes",
+  "delta": 0.03,
+  "eta": 0.004,
+  "flip_vs_single_world": 12,
+  "flip_vs_world_frequency": 11,
+  "model_type": "compact_mlp",
+  "n_candidates": 2727,
+  "n_pwfs_accept": 45,
+  "n_worlds": 9,
+  "neighbor_accepts_pwfs_rejects_count": 17,
+  "run_name": "diabetes_mi_x_seed_mlp",
+  "world_family": "mi_x_seed"
+}
